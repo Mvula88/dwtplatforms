@@ -4,10 +4,10 @@ import Link from "next/link";
 import { useState, ReactNode } from "react";
 
 const quickLinks = [
-  { href: "#hero", label: "Home" },
-  { href: "#services", label: "Services" },
-  { href: "#pricing", label: "Pricing" },
-  { href: "#contact", label: "Contact" },
+  { href: "/#hero", label: "Home" },
+  { href: "/#services", label: "Services" },
+  { href: "/#pricing", label: "Pricing" },
+  { href: "/#contact", label: "Contact" },
 ];
 
 const services = ["Website Design", "Custom Software", "School Systems", "Hosting & Support", "E-Commerce", "Maintenance"];
@@ -159,7 +159,7 @@ export default function Footer() {
               {services.map((service) => (
                 <li key={service}>
                   <Link
-                    href="#services"
+                    href="/#services"
                     style={{
                       color: "rgba(255, 255, 255, 0.7)",
                       fontSize: "14px",
@@ -210,8 +210,8 @@ export default function Footer() {
                 <svg style={{ width: "20px", height: "20px", color: "#5ce1e6", marginTop: "2px", flexShrink: 0 }} fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
-                <a href="mailto:dwtnamibia@gmail.com" style={{ color: "rgba(255, 255, 255, 0.7)", fontSize: "14px", textDecoration: "none", transition: "color 0.3s ease" }}>
-                  dwtnamibia@gmail.com
+                <a href="mailto:info@dwtplatforms.com" style={{ color: "rgba(255, 255, 255, 0.7)", fontSize: "14px", textDecoration: "none", transition: "color 0.3s ease" }}>
+                  info@dwtplatforms.com
                 </a>
               </li>
             </ul>
@@ -267,12 +267,12 @@ export default function Footer() {
               &copy; {currentYear} Digital Wave Technologies CC. All rights reserved.
             </p>
             <div style={{ display: "flex", alignItems: "center", gap: "24px", fontSize: "14px", color: "rgba(255, 255, 255, 0.6)" }}>
-              <a href="#" style={{ color: "rgba(255, 255, 255, 0.6)", textDecoration: "none", transition: "color 0.3s ease" }}>
+              <Link href="/privacy" style={{ color: "rgba(255, 255, 255, 0.6)", textDecoration: "none", transition: "color 0.3s ease" }}>
                 Privacy Policy
-              </a>
-              <a href="#" style={{ color: "rgba(255, 255, 255, 0.6)", textDecoration: "none", transition: "color 0.3s ease" }}>
+              </Link>
+              <Link href="/terms" style={{ color: "rgba(255, 255, 255, 0.6)", textDecoration: "none", transition: "color 0.3s ease" }}>
                 Terms of Service
-              </a>
+              </Link>
             </div>
           </div>
         </div>

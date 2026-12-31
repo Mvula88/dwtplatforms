@@ -4,9 +4,9 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 
 const navLinks = [
-  { href: "#services", label: "Services" },
-  { href: "#pricing", label: "Pricing" },
-  { href: "#contact", label: "Contact" },
+  { href: "/#services", label: "Services" },
+  { href: "/#pricing", label: "Pricing" },
+  { href: "/#contact", label: "Contact" },
 ];
 
 export default function Navigation() {
@@ -327,8 +327,8 @@ export default function Navigation() {
               </svg>
               WhatsApp Us
             </a>
-            <a
-              href="#contact"
+            <Link
+              href="/#contact"
               onClick={closeMobileMenu}
               style={{
                 display: "flex",
@@ -345,7 +345,7 @@ export default function Navigation() {
               }}
             >
               Get a Quote
-            </a>
+            </Link>
           </div>
 
           {/* Contact Info */}
@@ -365,7 +365,7 @@ export default function Navigation() {
               +264 81 321 4813
             </a>
             <a
-              href="mailto:dwtnamibia@gmail.com"
+              href="mailto:info@dwtplatforms.com"
               style={{
                 color: "#0d4f4f",
                 fontWeight: 500,
@@ -374,7 +374,7 @@ export default function Navigation() {
                 transition: "color 0.3s ease",
               }}
             >
-              dwtnamibia@gmail.com
+              info@dwtplatforms.com
             </a>
           </div>
         </div>

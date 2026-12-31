@@ -321,7 +321,7 @@ ${formState.message}`;
               </a>
 
               <a
-                href="mailto:dwtnamibia@gmail.com"
+                href="mailto:info@dwtplatforms.com"
                 onMouseEnter={() => setHoveredContact(2)}
                 onMouseLeave={() => setHoveredContact(null)}
                 style={{
@@ -356,7 +356,7 @@ ${formState.message}`;
                 </div>
                 <div>
                   <div style={{ color: "#ffffff", fontWeight: 600 }}>Email Us</div>
-                  <div style={{ color: "rgba(255, 255, 255, 0.6)", fontSize: "14px" }}>dwtnamibia@gmail.com</div>
+                  <div style={{ color: "rgba(255, 255, 255, 0.6)", fontSize: "14px" }}>info@dwtplatforms.com</div>
                 </div>
               </a>
 
