@@ -22,8 +22,8 @@ const luckiestGuy = Luckiest_Guy({
 
 export const metadata: Metadata = {
   title: "DWT Websites & Software | Web Design & Software Development in Namibia",
-  description: "Professional website design, custom software development, and business systems for Namibian businesses. If you can dream it, we can build it. Based in Oshakati, serving all of Namibia.",
-  keywords: ["web design Namibia", "software development Namibia", "website design Oshakati", "custom software Namibia", "DWT Platforms", "Digital Wave Technologies", "business systems Namibia"],
+  description: "Professional website design, custom software development, and business systems for Namibian businesses. If you can dream it, we can build it. Based in Ongwediva, serving all of Namibia.",
+  keywords: ["web design Namibia", "software development Namibia", "website design Ongwediva", "custom software Namibia", "DWT Platforms", "Digital Wave Technologies", "business systems Namibia"],
   authors: [{ name: "Digital Wave Technologies" }],
   creator: "Digital Wave Technologies",
   openGraph: {

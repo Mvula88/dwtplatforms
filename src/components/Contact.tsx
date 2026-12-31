@@ -396,7 +396,7 @@ ${formState.message}`;
                 </div>
                 <div>
                   <div style={{ color: "#ffffff", fontWeight: 600 }}>Visit Us</div>
-                  <div style={{ color: "rgba(255, 255, 255, 0.6)", fontSize: "14px" }}>Oshakati, Namibia</div>
+                  <div style={{ color: "rgba(255, 255, 255, 0.6)", fontSize: "14px" }}>Ongwediva, Namibia</div>
                 </div>
               </div>
             </div>
