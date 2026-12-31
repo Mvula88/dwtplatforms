@@ -264,7 +264,7 @@ export default function Footer() {
               }
             `}</style>
             <p style={{ color: "rgba(255, 255, 255, 0.6)", fontSize: "14px", textAlign: "center" }}>
-              &copy; {currentYear} Digital Wave Technologies. All rights reserved.
+              &copy; {currentYear} Digital Wave Technologies CC. All rights reserved.
             </p>
             <div style={{ display: "flex", alignItems: "center", gap: "24px", fontSize: "14px", color: "rgba(255, 255, 255, 0.6)" }}>
               <a href="#" style={{ color: "rgba(255, 255, 255, 0.6)", textDecoration: "none", transition: "color 0.3s ease" }}>
