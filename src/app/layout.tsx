@@ -54,6 +54,7 @@ export default function RootLayout({
     <html lang="en">
       <head>
         <meta name="theme-color" content="#0d4f4f" />
+        <meta name="facebook-domain-verification" content="l6ups55jstm4u1d6sv7yh9yyskfh95" />
       </head>
       <body
         className={`${montserrat.variable} ${poppins.variable} ${luckiestGuy.variable} antialiased`}
